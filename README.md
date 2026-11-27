@@ -4,7 +4,7 @@
 
 I work at the intersection of software development and IT operations, building and supporting practical systems that help people get their work done.
 
-## Featured project
+## Featured projects
 
 ### [DevDad CI4 OpenAI](https://github.com/DevDadZa/ci4-openai)
 
@@ -17,6 +17,18 @@ A reusable CodeIgniter 4 package connecting business applications to the OpenAI 
 **Built with:** PHP · CodeIgniter 4 · OpenAI API · PHPUnit · GitHub Actions
 
 [Explore the code and documentation →](https://github.com/DevDadZa/ci4-openai#readme)
+
+### [DevDad CI4 WATI](https://github.com/DevDadZa/ci4-wati)
+
+A reusable CodeIgniter 4 package for WATI's V3 API: approved WhatsApp templates, session replies, and webhook parsing.
+
+- Recipient-result validation, correlation IDs, and explicit handling of uncertain sends.
+- Offline appointment demo and automated tests on PHP 8.2, 8.3, and 8.4, including local HTTPS checks.
+- Live WATI sends and real webhook delivery still require account-level verification.
+
+**Built with:** PHP · CodeIgniter 4 · WATI API · PHPUnit · GitHub Actions
+
+[Explore the code and documentation →](https://github.com/DevDadZa/ci4-wati#readme)
 
 ## What I work with
 
