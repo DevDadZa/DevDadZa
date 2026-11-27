@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I’m Alwyn C. Joubert 👋
 
-<!--
-**DevDadZa/DevDadZa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Operations Manager · Business Systems · Integrations & Automation**
 
-Here are some ideas to get you started:
+I work at the intersection of software development and IT operations, building and supporting practical systems that help people get their work done.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+- **Backend development:** PHP and CodeIgniter
+- **Databases:** MySQL, MariaDB and SQL
+- **Integrations:** APIs, webhooks and business workflow automation
+- **Operations:** Troubleshooting, reliability and maintaining live business systems
+
+## What matters to me
+
+Understanding the business problem, making systems easier to use, and following an issue through from diagnosis to a verified fix.
+
+## About this GitHub
+
+I’m building a public portfolio of personal projects, useful tools and practical examples of how I approach problems. I’m interested in connecting with people working on backend development, integrations and IT operations.
+
+---
+
+> Colossians 3:23 — Whatever you do, work at it with all your heart.
+
+<!-- // Colossians 3:23 - Whatever you do, work at it with all your heart. -->
